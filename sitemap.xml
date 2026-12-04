@@ -71,11 +71,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://test-purchase-check.xyz/posts/review-003-pn4mbu.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://test-purchase-check.xyz/posts.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
